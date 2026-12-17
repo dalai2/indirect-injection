@@ -241,4 +241,4 @@ MIT. See `LICENSE`.
 
 ## Contact
 
-aguirredalai6@gmail.com
+aguirredalai6@gmail.com · [LinkedIn](https://www.linkedin.com/in/dalai-aguirre-jimenez/)
