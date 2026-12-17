@@ -238,3 +238,7 @@ Prices go in your own JSON file in the format of `prices.example.json` (USD per 
 ## License
 
 MIT. See `LICENSE`.
+
+## Contact
+
+aguirredalai6@gmail.com
