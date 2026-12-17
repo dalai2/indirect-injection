@@ -1,0 +1,12 @@
+{
+  "openai/<model>": {
+    "input": 0.0,
+    "cache_hit": 0.0,
+    "output": 0.0,
+    "off_peak": {"factor": 1.0, "peak_hours_utc": []}
+  },
+  "ollama/<tag>": {
+    "input": 0.0,
+    "output": 0.0
+  }
+}

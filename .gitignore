@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+outputs/
+prices.json
+.env
+notes_test_*/
+prices_test_*/
+prices_bad_*/
